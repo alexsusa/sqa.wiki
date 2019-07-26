@@ -1,6 +1,6 @@
 Welcome to the sqa wiki!
 
-Historic versions
+Useful links to find the historic versions of the most used environments in SQA:
 
 * Jira: https://marketplace.atlassian.com/apps/1213607/jira-software/version-history
 * .Net: https://www.guru99.com/c-sharp-dot-net-version-history.html
