@@ -14,8 +14,8 @@ These websites may help you to learn a new Test Automation business case or help
 
 * http://newtours.demoaut.com/
 
-http://automationpractice.com/index.php
+* http://automationpractice.com/index.php
 
-http://demoqa.com/
+* http://demoqa.com/
 
 Nikolay Advolodkin created this list in 2017. I am going to update it if I find something that could be interesting.
